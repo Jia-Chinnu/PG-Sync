@@ -2,7 +2,7 @@
 
 PG-Sync is a centralized, full-stack digital management system designed to streamline and automate Paying Guest (PG) accommodations. It replaces inefficient manual tracking with robust automated billing, role-based dashboards, and image processing for expense tracking.
 
-🌐 **Live Demo:** [https://pg-sync-production.up.railway.app](pg-sync-1.onrender.com)
+🌐 **Live Demo:** [pg-sync-1.onrender.com](pg-sync-1.onrender.com)
 
 ---
 
